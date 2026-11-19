@@ -1,0 +1,13 @@
+{
+  global:
+    open;
+    open64;
+    openat;
+    openat64;
+    __open_2;
+    __open64_2;
+    __openat_2;
+    __openat64_2;
+  local:
+    *;
+};
